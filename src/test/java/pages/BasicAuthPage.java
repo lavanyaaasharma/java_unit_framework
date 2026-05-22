@@ -1,5 +1,6 @@
 package pages;
 
+import aquality.selenium.browser.AqualityServices;
 import aquality.selenium.forms.Form;
 import constants.LocatorConstants;
 import org.openqa.selenium.By;
@@ -12,7 +13,6 @@ public class BasicAuthPage extends Form {
     }
 
     public boolean isSuccessMsgDisplayed() {
-        // todo: implement
-        return false;
+            return AqualityServices.getElementFactory().getLabel(By.xpath(String.format(LocatorConstants.PARTICULAR_TEXT_XPATH, "Congratulations")), "Success Message").state().isDisplayed();
     }
 }

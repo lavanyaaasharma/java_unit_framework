@@ -19,7 +19,6 @@ public class JavaScriptAlertsPage extends Form {
     public JavaScriptAlertsPage() {
         super(By.xpath(String.format(LocatorConstants.PRECISE_TEXT_XPATH, PAGE_NAME)), PAGE_NAME);
     }
-
     public void clickForJsAlertBtn() {
         clickForJsAlertBtn.click();
     }

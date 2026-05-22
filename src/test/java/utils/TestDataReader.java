@@ -9,7 +9,11 @@ public class TestDataReader {
     private final String DATA_TABLE_FILE_PATH = TEST_DATA_PATH + "dataTableData.json";
     private final String FILE_DATA_PATH = TEST_DATA_PATH + "fileData.json";
 
-    // TODO: add a method for deserialization of userData.json file from resources to a class-model
+    private final String USER_DATA_FILE_PATH = TEST_DATA_PATH + "userData.json";
+
+    public UserData getUserData() {
+        return JsonUtils.deserializeJson(USER_DATA_FILE_PATH, UserData.class);
+    }
 
     public DataTableData getDataTableData() {
         return JsonUtils.deserializeJson(DATA_TABLE_FILE_PATH, DataTableData.class);

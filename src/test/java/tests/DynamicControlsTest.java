@@ -1,5 +1,7 @@
 package tests;
 
+import constants.MainPageNavigation;
+import org.testng.Assert;
 import pages.DynamicControlsPage;
 import org.testng.annotations.Test;
 
@@ -11,6 +13,10 @@ public class DynamicControlsTest extends BaseTest {
 
     @Test
     public void dynamicControlsTest() {
-        // todo: add test
+        mainPage.clickNavigationLink(MainPageNavigation.DYNAMIC_CONTROLS);
+        dynamicControlsPage.clickEnableBtn();
+        Assert.assertTrue(dynamicControlsPage.isInputEnabled(), "Input is not enabled");
+        dynamicControlsPage.typeText(randomText);
+        Assert.assertEquals(dynamicControlsPage.getInputText(), randomText, "Text is not correct");
     }
 }

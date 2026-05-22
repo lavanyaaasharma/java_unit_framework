@@ -18,9 +18,10 @@ public class DataTablesPage extends Form {
     }
 
     public List<String> getFirstDueList() {
-        // todo: implement
-        return null;
-    }
+            return getFirstDueLblList().stream()
+                    .map(label -> label.getText())
+                    .collect(java.util.stream.Collectors.toList());
+        }
 
     private List<ILabel> getFirstDueLblList() {
         return AqualityServices.getElementFactory().findElements(due, "due", ElementType.LABEL);
