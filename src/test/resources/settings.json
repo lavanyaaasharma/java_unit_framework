@@ -13,7 +13,8 @@
         "profile.default_content_settings.popups": "0",
         "disable-popup-blocking": "true",
         "download.prompt_for_download": "false",
-        "download.default_directory": "C:\\Users\\lavan\\java_unit_framework\\downloads"
+        "download.default_directory": "C:\\Users\\lavan\\java_unit_framework\\downloads",
+        "plugins.always_open_pdf_externally": "true"
       },
       "loggingPreferences": {
         "Performance": "All"
@@ -100,12 +101,12 @@
     }
   },
   "timeouts": {
-    "timeoutImplicit": 0,
+    "timeoutCommand": 120,
     "timeoutCondition": 30,
-    "timeoutScript": 10,
-    "timeoutPageLoad": 15,
+    "timeoutImplicit": 0,
+    "timeoutPageLoad": 30000,
     "timeoutPollingInterval": 300,
-    "timeoutCommand": 120
+    "timeoutScript": 30000
   },
   "retry": {
     "number": 2,

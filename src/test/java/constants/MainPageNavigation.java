@@ -9,7 +9,9 @@ public enum MainPageNavigation {
     DYNAMIC_CONTROLS("Dynamic Controls"),
     FILE_DOWNLOAD("File Download"),
     FILE_UPLOAD("File Upload"),
-    BASIC_AUTH("Basic Auth");
+    BASIC_AUTH("Basic Auth"),
+    CALENDAR("Calendar"),
+    WEATHER("Weather");
 
     private final String label;
 
